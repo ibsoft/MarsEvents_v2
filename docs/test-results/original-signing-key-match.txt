@@ -1,0 +1,5 @@
+Original MarsEvents signing-key verification
+Certificate SHA-256: e93a55940489295568c8b676260094f2e0e8c19a7ead34ab8e190c72856140bf
+Matches: Downloads/org.marsevents.apk, Downloads/MarsEvents-1.1.7.apk, work/MarsEvents/release/MarsEvents-1.1.7.apk, Development/AstroChronos/release/MarsEvents-1.1.7.apk. All APK signatures verified.
+Matching PrivateKeyEntry: /home/ioannisb/.android/debug.keystore, alias androiddebugkey.
+Server acceptance not yet tested. No phone app/data changed.

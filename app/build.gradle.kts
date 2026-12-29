@@ -3,18 +3,18 @@ android {
     namespace = "org.marsevents"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
-        applicationId = "org.marsevents.v2"
+        applicationId = "org.marsevents"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
+        versionCode = 14
         versionName = "2.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
+        getByName("debug") { applicationIdSuffix = ".v2" }
         getByName("release") {
             isDebuggable = false
-            // Private device update: preserve the certificate of the already-installed app.
-            // Public distribution requires a separately managed release signing process.
+            // Distribution APK is signed externally with the private release key.
 
         }
     }

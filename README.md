@@ -1,6 +1,6 @@
 # MarsEvents — offline edition 2.0.0
 
-Android Mars observing app, using the same local-tool architecture as JupiterEvents. Project folder: `MarsEvents_v2`; launcher name: **MarsEvents**. The private test package is `org.marsevents.v2`, so it installs alongside the original MarsEvents without overwriting its data.
+Android Mars observing app, using the same local-tool architecture as JupiterEvents. Project folder: `MarsEvents_v2`; launcher name: **MarsEvents**. The public release package is `org.marsevents` (version code 14). The private test package is `org.marsevents.v2`, so it installs alongside the original MarsEvents without overwriting its data.
 
 ## Included
 
