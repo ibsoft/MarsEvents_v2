@@ -1,0 +1,21 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V3.0 Signer: certificate DN: CN=MarsEvents
+V3.0 Signer: certificate SHA-256 digest: 391d19d601a149d2d369220064432404b0a076a1d2c62345cc7082c0a6381e5b
+V3.0 Signer: certificate SHA-1 digest: 6d8645f8f240befababfa8c126b67e2edfef2559
+V3.0 Signer: certificate MD5 digest: 6375a7c476b7c5d7bf215a6ad33b016d
+V3.0 Signer: key algorithm: RSA
+V3.0 Signer: key size (bits): 3072
+V3.0 Signer: public key SHA-256 digest: 1a566bf73317e09351ea9c77f32a4f5f7e8b9a03b7ffdbb9727b88e284d0a265
+V3.0 Signer: public key SHA-1 digest: 9eae9eb5f94d5385411e27c3d529d8ba250d7f7a
+V3.0 Signer: public key MD5 digest: 77b6db3e2050e588f609052d43c10eb2
+
+Alignment: passed (16 KiB native libraries)
+Debuggable: false
