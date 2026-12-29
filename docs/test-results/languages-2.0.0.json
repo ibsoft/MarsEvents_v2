@@ -1,0 +1,30 @@
+[
+  {
+    "lang": "el",
+    "ready": "complete",
+    "mars": true,
+    "title": "Άρης, βράδυ 28/12/26",
+    "errors": []
+  },
+  {
+    "lang": "fr",
+    "ready": "complete",
+    "mars": true,
+    "title": "Mars, soirée du 28/12/26",
+    "errors": []
+  },
+  {
+    "lang": "es",
+    "ready": "complete",
+    "mars": true,
+    "title": "Marte, noche del 28/12/26",
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "ready": "complete",
+    "mars": true,
+    "title": "Mars, evening of 28 Dec 26",
+    "errors": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "lang": "en",
+  "mars": true,
+  "events": 1848,
+  "section": "tonight",
+  "errors": [],
+  "host": "marseventsv2.local",
+  "weather_chart_points": [
+    44,
+    66,
+    44,
+    22,
+    22
+  ],
+  "weather_data": "Existing phone cache; no synthetic phone data injected"
+}

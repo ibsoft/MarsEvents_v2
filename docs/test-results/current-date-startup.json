@@ -1,0 +1,15 @@
+{
+  "initial": {
+    "today": "2026-12-29",
+    "observing": "2026-12-29",
+    "calendar": "2026-12-29",
+    "errors": []
+  },
+  "manual_date_selection": true,
+  "restart_after_yesterday_selection": {
+    "today": "2026-12-29",
+    "observing": "2026-12-29",
+    "calendar": "2026-12-29",
+    "errors": []
+  }
+}

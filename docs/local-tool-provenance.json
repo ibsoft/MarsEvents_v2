@@ -1,0 +1,14 @@
+{
+  "source": "https://planetary-events.github.io/?planet=mars&lang=en",
+  "retrieved": "2026-12-29",
+  "sha256": "8db34850d5b4832daff81a1cd3de03f5a6bdd7ac1c908dabc44ac3fcead22849",
+  "original_html_unmodified": true,
+  "bundled_in_apk": true,
+  "event_season": "2026-10-01 through 2027-06-30 (source 272-day window)",
+  "mars_dense_table_start": "2026-09-30T23:59:59.984000+00:00",
+  "mars_dense_table_end": "2027-06-30T21:59:59.984000+00:00",
+  "long_table_start": "2015-12-31T00:00:00+00:00",
+  "long_table_end": "2036-01-04T00:00:00+00:00",
+  "permission_record": "REUSE-PERMISSION.md",
+  "scope": "Private owner testing. No new distribution-rights claim."
+}

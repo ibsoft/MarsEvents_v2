@@ -1,0 +1,68 @@
+{
+  "app": "MarsEvents",
+  "version": "2.0.0",
+  "device": "Xiaomi",
+  "capture_date": "2026-12-29",
+  "images": [
+    {
+      "file": "00-splash.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "2fe035b33e15945ca271c875b3c8a70ecf6aa5f948a92c49bff4911cad16bc32"
+    },
+    {
+      "file": "01-tonight.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "de98b707ee87ad948d7d6388233e2381bd5de332d47090a828613085ef282bac"
+    },
+    {
+      "file": "02-timeline-and-phase.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "43d033098a3e97e50deebb37fcb9269e18fa4d8e44473deb58f194f794373008"
+    },
+    {
+      "file": "03-events-calendar.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "b66c7c0f4235b4593980830e1eef20b6b295736417b8c3f6672396398960c03f"
+    },
+    {
+      "file": "04-events-list.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "0a7f7c8cb25288256a92292f0d9e564ce7881134bb19b280c2a688151d915b4d"
+    },
+    {
+      "file": "05-weather.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "2f2618cc1696eace4d9e20907888e1f52529cbe9a5a821d0103dd1159bb749c2"
+    },
+    {
+      "file": "06-settings.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "6ad10cb3799830a60c70e8c8bc44113e7a97c6e3b368d18b1bcb41ed1168484d"
+    },
+    {
+      "file": "07-atlas.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "b2b30ccfe1a48817dd3ffa5c0da6a986452ab093f1ed5ae62f6e25619c925ae1"
+    },
+    {
+      "file": "08-hourly-weather-charts.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "cc9799883f707768e392bbfc3dc4fe20ecae3adc4f551f659f7142cbdcc59345"
+    },
+    {
+      "file": "09-mars-globe.png",
+      "width": 1220,
+      "height": 2712,
+      "sha256": "9649e06badb3bd37010a893dc2777f883549d7eabc23a2f1108475ddc4c9e938"
+    }
+  ]
+}
