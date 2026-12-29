@@ -29,6 +29,7 @@ open class OriginalToolActivity:FeedbackActivity(){
  internal lateinit var toolRoot:LinearLayout
  private val root get()=toolRoot
  @Volatile private var weatherUntil=0L
+ @Volatile private var campaignUntil=0L
  private var fullView:View?=null
  private var fullCallback:WebChromeClient.CustomViewCallback?=null
  private var pendingExport:File?=null
@@ -74,6 +75,7 @@ open class OriginalToolActivity:FeedbackActivity(){
     override fun shouldInterceptRequest(view:WebView,request:WebResourceRequest):WebResourceResponse?{
      val uri=request.url
      if(uri.scheme=="https"&&uri.host==HOST&&uri.path=="/")return htmlResponse()
+     if(uri.scheme=="https"&&uri.host==HOST&&uri.path=="/campaign"&&request.method=="GET")return campaignResponse()
      if(uri.scheme=="https"&&uri.host=="api.open-meteo.com"&&uri.path=="/v1/forecast"&&request.method=="GET"&&android.os.SystemClock.elapsedRealtime()<weatherUntil)return null
      // Forecast access is explicitly enabled for one minute; other remote requests remain blocked.
      return WebResourceResponse("text/plain","UTF-8",403,"Offline",mapOf("Access-Control-Allow-Origin" to "*"),ByteArrayInputStream("Offline tool: use the native Weather tab for fresh forecasts.".toByteArray()))
@@ -116,7 +118,7 @@ open class OriginalToolActivity:FeedbackActivity(){
   // Seed once, so the original tool retains its own feature and site settings across restarts.
   val init="if(!localStorage.getItem('phemuSite')){localStorage.setItem('phemuSite',${JSONObject.quote(seed.toString())});localStorage.setItem('jupiterNativeSite',${JSONObject.quote(site.toString())});}localStorage.setItem('phemuNight','${if(p.getBoolean("red",false))1 else 0}');"
   val languageAdapter="window.marsGreek="+assets.open("local-tool/mars-el.json").bufferedReader().use{it.readText()}+";\nwindow.jupiterGreek="+assets.open("local-tool/el.json").bufferedReader().use{it.readText()}+";\nwindow.jupiterGreekText="+assets.open("i18n/el.json").bufferedReader().use{it.readText()}+";\n"+assets.open("local-tool/language-adapter.js").bufferedReader().use{it.readText()}
-  val adapter=languageAdapter+"\n"+assets.open("local-tool/adapter.js").bufferedReader().use{it.readText()}+"\n"+assets.open("local-tool/forecast-dashboard.js").bufferedReader().use{it.readText()}
+  val adapter=languageAdapter+"\n"+assets.open("local-tool/adapter.js").bufferedReader().use{it.readText()}+"\n"+assets.open("local-tool/mars-date-card.js").bufferedReader().use{it.readText()}+"\n"+assets.open("local-tool/campaign.js").bufferedReader().use{it.readText()}+"\n"+assets.open("local-tool/forecast-dashboard.js").bufferedReader().use{it.readText()}
   val csp="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data: https://api.open-meteo.com; frame-src 'none'; object-src 'none'; form-action 'none'; worker-src 'none'"
   val injection="<meta http-equiv=\"Content-Security-Policy\" content=\"$csp\"><script>$init\n$adapter</script>"
   val raw=assets.open("local-tool/index.html").bufferedReader().use{it.readText()};val head=Regex("<head[^>]*>",RegexOption.IGNORE_CASE).find(raw) ?: error("Missing HTML head")
@@ -128,7 +130,42 @@ open class OriginalToolActivity:FeedbackActivity(){
   return WebResourceResponse("text/html","UTF-8",ByteArrayInputStream(localizedHtml.toByteArray()))
  }
  private fun printLocal(){(getSystemService(PRINT_SERVICE) as PrintManager).print("MarsEvents",web.createPrintDocumentAdapter("MarsEvents"),PrintAttributes.Builder().build())}
+ private fun campaignResponse():WebResourceResponse {
+  fun response(code:Int,body:String)=WebResourceResponse("application/json","UTF-8",code,if(code==200)"OK" else "Unavailable",mapOf("Cache-Control" to "no-store"),ByteArrayInputStream(body.toByteArray()))
+  if(android.os.SystemClock.elapsedRealtime()>=campaignUntil)return response(403,"{}")
+  campaignUntil=0L // one request per deliberate refresh; no background polling
+  return try {
+   val connection=java.net.URL("https://snowy-limit-3c3cphemu-obs.xavier-meex.workers.dev/comea").openConnection() as java.net.HttpURLConnection
+   try {
+    connection.connectTimeout=10000;connection.readTimeout=15000;connection.instanceFollowRedirects=false
+    connection.setRequestProperty("Accept","application/json")
+    if(connection.responseCode!=200)return response(502,"{}")
+    val bytes=connection.inputStream.use{input->
+     val output=java.io.ByteArrayOutputStream();val buffer=ByteArray(8192)
+     while(output.size()<=1024*1024){val n=input.read(buffer);if(n<0)break;output.write(buffer,0,n)}
+     output.toByteArray()
+    }
+    if(bytes.size>1024*1024)return response(502,"{}")
+    response(200,bytes.toString(Charsets.UTF_8))
+   } finally {connection.disconnect()}
+  } catch(_:Exception){response(503,"{}")}
+ }
  inner class ExportBridge{
+  @JavascriptInterface fun martianDate():String = runCatching {
+   val now=java.time.Instant.now()
+   val date=org.marsevents.core.MarsCalendar.yearDate(now)
+   val season=org.marsevents.core.MarsCalendar.at(now)
+   JSONObject().put("sol",date?.solOfYear ?: JSONObject.NULL).put("year",date?.year ?: JSONObject.NULL)
+    .put("north",org.marsevents.core.MarsCalendar.hemisphereSeason(season.solarLongitude,true))
+    .put("south",org.marsevents.core.MarsCalendar.hemisphereSeason(season.solarLongitude,false)).toString()
+  }.getOrDefault("{}")
+
+  @JavascriptInterface fun allowCampaign():Boolean {
+   if(!AppFeedback.requireOnline(this@OriginalToolActivity))return false
+   campaignUntil=android.os.SystemClock.elapsedRealtime()+60000
+   return true
+  }
+
   @JavascriptInterface fun controlsSize(height:Int){if(height in 100..20000)runOnUiThread{controlsHeight=height}}
   @JavascriptInterface fun observingSite(raw:String){
    runCatching{

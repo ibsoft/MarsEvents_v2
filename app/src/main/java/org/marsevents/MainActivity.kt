@@ -48,7 +48,6 @@ class MainActivity:OriginalToolActivity(){
       Text("MarsEvents · 2.0.0",style=MaterialTheme.typography.labelSmall)
      }
      else->Column(Modifier.fillMaxSize()){
-      if(tab==0)MartianDateCard()
       if(tab==1)Row{
        TextButton(onClick={host.showToolSection("calendar")}){Text(v2Text("Calendar","Ημερολόγιο","Calendrier","Calendario"))}
        TextButton(onClick={host.showToolSection("list")}){Text(v2Text("Event list","Λίστα γεγονότων","Liste des événements","Lista de eventos"))}
@@ -60,27 +59,5 @@ class MainActivity:OriginalToolActivity(){
    val labels=listOf(v2Text("Tonight","Απόψε","Ce soir","Esta noche"),v2Text("Events","Γεγονότα","Événements","Eventos"),v2Text("Weather","Καιρός","Météo","Tiempo"),v2Text("Atlas","Άτλας","Atlas","Atlas"),v2Text("Settings","Ρυθμίσεις","Réglages","Ajustes"))
    NavigationBar(containerColor=scheme.surface){labels.forEachIndexed{i,label->NavigationBarItem(selected=tab==i,onClick={tab=i},icon={Text(listOf("◉","≡","☁","◎","⚙")[i])},label={Text(label,maxLines=1)})}}
   }}
- }
-}
-@Composable private fun MartianDateCard(){
- val now=marsNow()
- val date=remember(now){org.marsevents.core.MarsCalendar.yearDate(now)}
- val season=remember(now){org.marsevents.core.MarsCalendar.at(now)}
- Card(modifier=Modifier.fillMaxWidth().padding(horizontal=12.dp,vertical=8.dp),shape=RoundedCornerShape(16.dp),colors=CardDefaults.cardColors(containerColor=MaterialTheme.colorScheme.surface)){
-  Column(Modifier.padding(14.dp),verticalArrangement=Arrangement.spacedBy(4.dp)){
-   Text(v2Text("Mars now","Ο Άρης τώρα","Mars maintenant","Marte ahora"),style=MaterialTheme.typography.labelLarge,color=MaterialTheme.colorScheme.secondary)
-   Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(20.dp)){
-    Column(Modifier.weight(1f)){
-     Text(v2Text("Martian day · Sol","Αρειανή ημέρα · Sol","Jour martien · Sol","Día marciano · Sol"),style=MaterialTheme.typography.bodySmall)
-     Text(date?.solOfYear?.toString() ?: "—",style=MaterialTheme.typography.headlineSmall,color=MaterialTheme.colorScheme.primary)
-    }
-    Column(Modifier.weight(1f)){
-     Text(v2Text("Martian year","Αρειανό έτος","Année martienne","Año marciano"),style=MaterialTheme.typography.bodySmall)
-     Text(date?.year?.toString() ?: "—",style=MaterialTheme.typography.headlineSmall,color=MaterialTheme.colorScheme.primary)
-    }
-   }
-   Text(v2Text("North","Βορράς","Nord","Norte")+" · "+AppText.season(org.marsevents.core.MarsCalendar.hemisphereSeason(season.solarLongitude,true))+"    "+v2Text("South","Νότος","Sud","Sur")+" · "+AppText.season(org.marsevents.core.MarsCalendar.hemisphereSeason(season.solarLongitude,false)),style=MaterialTheme.typography.bodyMedium,color=MaterialTheme.colorScheme.secondary)
-   Text(if(date==null)v2Text("Date outside calendar coverage","Η ημερομηνία είναι εκτός κάλυψης","Date hors couverture du calendrier","Fecha fuera de la cobertura del calendario") else v2Text("Sol 1 starts at northern spring equinox.","Το Sol 1 αρχίζει στην εαρινή ισημερία του βορρά.","Le sol 1 commence à l’équinoxe de printemps boréal.","El sol 1 comienza en el equinoccio de primavera boreal."),style=MaterialTheme.typography.labelSmall,color=MaterialTheme.colorScheme.onSurfaceVariant)
-  }
  }
 }

@@ -8,61 +8,85 @@
       "file": "00-splash.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "2fe035b33e15945ca271c875b3c8a70ecf6aa5f948a92c49bff4911cad16bc32"
+      "captured_at": "2026-12-29T10:47:26.993608+02:00",
+      "sha256": "e7404a2a6c4dea5f9b1ce959304326b40ad5357608a35f88e0f3d46ca4ca72a3"
     },
     {
       "file": "01-tonight.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "de98b707ee87ad948d7d6388233e2381bd5de332d47090a828613085ef282bac"
+      "captured_at": "2026-12-29T10:47:46.171640+02:00",
+      "sha256": "5151fe6c6556af46393d5ff4c1bbbcb0ec980424a4bfb6b015bc7f4744bed1a6"
     },
     {
       "file": "02-timeline-and-phase.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "43d033098a3e97e50deebb37fcb9269e18fa4d8e44473deb58f194f794373008"
+      "captured_at": "2026-12-29T10:47:48.812644+02:00",
+      "sha256": "f28066952172290570e6b30c6c4cb507fef21ff90960d5f82c4587eff6e31a75"
     },
     {
       "file": "03-events-calendar.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "b66c7c0f4235b4593980830e1eef20b6b295736417b8c3f6672396398960c03f"
+      "captured_at": "2026-12-29T10:47:56.330656+02:00",
+      "sha256": "c45bd6fdc899f9d95587b0a8ca5b6f9221ee0a20dddfaa84275be3d7c72a56ab"
     },
     {
       "file": "04-events-list.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "0a7f7c8cb25288256a92292f0d9e564ce7881134bb19b280c2a688151d915b4d"
+      "captured_at": "2026-12-29T10:48:49.646737+02:00",
+      "sha256": "baad473f0d1c66ac11d5869f60b5d0746ccbaab91bc43a43f50a10367cbded06"
     },
     {
       "file": "05-weather.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "2f2618cc1696eace4d9e20907888e1f52529cbe9a5a821d0103dd1159bb749c2"
+      "captured_at": "2026-12-29T10:48:59.106751+02:00",
+      "sha256": "9d6f050eef392b6f599827a01a3b9a2e8b4a8f9ad9f6bd485804c697d0f90830"
     },
     {
       "file": "06-settings.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "6ad10cb3799830a60c70e8c8bc44113e7a97c6e3b368d18b1bcb41ed1168484d"
+      "captured_at": "2026-12-29T10:48:14.764685+02:00",
+      "sha256": "7997f2920a72a3447b13a84e2049741fd846a1b9f0bc0e3173fb6cdf9fc6af9c"
     },
     {
       "file": "07-atlas.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "b2b30ccfe1a48817dd3ffa5c0da6a986452ab093f1ed5ae62f6e25619c925ae1"
+      "captured_at": "2026-12-29T10:48:20.627694+02:00",
+      "sha256": "d4c3e5b648c08095dbfd665bb372f6b799016b65f588c57ec1139a06fc116e06"
     },
     {
       "file": "08-hourly-weather-charts.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "cc9799883f707768e392bbfc3dc4fe20ecae3adc4f551f659f7142cbdcc59345"
+      "captured_at": "2026-12-29T10:49:01.437754+02:00",
+      "sha256": "a5a56c82259ac4a97696054436f4a2801c179ed119bda4d9f45034867f0247ac"
     },
     {
       "file": "09-mars-globe.png",
       "width": 1220,
       "height": 2712,
-      "sha256": "9649e06badb3bd37010a893dc2777f883549d7eabc23a2f1108475ddc4c9e938"
+      "captured_at": "2026-12-29T10:47:47.540642+02:00",
+      "sha256": "58588de78518f7fd2bf590eb6f84da1b73be69505a30441e125557e9ab03dd2d"
+    },
+    {
+      "file": "10-campaign-calendar.png",
+      "width": 1220,
+      "height": 2712,
+      "captured_at": "2026-12-29T10:47:50.089646+02:00",
+      "sha256": "8f5b7361ac276d1402bbc460a3edffb4156241621ca07d25823e29a2f95fee50"
+    },
+    {
+      "file": "11-campaign-solar-wind-map.png",
+      "width": 1220,
+      "height": 2712,
+      "captured_at": "2026-12-29T10:47:51.365648+02:00",
+      "sha256": "562b3b4b7517075f4f637a279977bb8c30fea0c85cce2ed27b6b43e0a6ce341d"
     }
   ]
 }

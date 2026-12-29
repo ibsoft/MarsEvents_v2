@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-29",
+  "target": "live COMEA aggregation endpoint used by original source",
+  "tests": 3,
+  "passed": 3,
+  "exit_code": 0,
+  "command": "bash postman/campaign/check.sh"
+}

@@ -1,0 +1,9 @@
+{
+  "calendar_days": 28,
+  "live_refresh": true,
+  "day_selection_and_open_night": true,
+  "offline_restart_calendar_and_map": true,
+  "failed_offline_refresh_keeps_cache": true,
+  "automatic_campaign_requests": false,
+  "errors": []
+}
