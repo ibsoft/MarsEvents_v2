@@ -15,7 +15,7 @@ Android Mars observing app, using the same local-tool architecture as JupiterEve
 
 The bundled source supplies the **2026–2027 event season**, with 272 days beginning 1 October 2026 at 12:00 UTC. These are Mars feature-meridian passages, geometric observing windows and key seasonal dates, not Jupiter-style mutual events. Outside that season, the source provides Mars appearance using long tables (2015-12-31 through 2036-01-04); this does not extend the seasonal event list or independently validate its accuracy. Phobos/Deimos coverage and numerical limits remain those of the source.
 
-Live campaign bulletins and ntfy alerts are not fetched by the offline WebView. External links open only on a deliberate tap. Aurora-zone geometry and campaign hypotheses are not an aurora-detection forecast. Weather is an observing-site forecast, not measured seeing.
+The first page includes the original 2027 COMEA campaign calendar and solar-wind map. Refresh campaign downloads and saves a validated bulletin, including all map data, for offline reopening. The source update time, saved time and date range remain visible; old bulletins are labelled. Failed refreshes keep the last good bulletin. No automatic campaign polling or ntfy alerts. External links open only on a deliberate tap. Aurora-zone geometry and campaign hypotheses are not an aurora-detection forecast. Weather is an observing-site forecast, not measured seeing.
 
 ## Build
 

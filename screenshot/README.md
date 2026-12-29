@@ -1,6 +1,6 @@
-# MarsEvents 2.0.0 — Xiaomi screenshots
+# MarsEvents — latest Xiaomi screenshots
 
-Ten unedited captures from the installed Android app on 29 December 2026. Images are 1220 × 2712 pixels. Weather screenshots show the phone’s existing forecast cache. Source scientific plots retain their original mobile layout and full-screen controls.
+Twelve fresh, unedited screenshots captured on 29 December 2026 from the installed latest build, including the scrolling Mars date card and offline campaign. Dimensions: 1220 × 2712. Weather and campaign show saved provider data. No notification banners are included in the final captures.
 
 - 00-splash.png
 - 01-tonight.png
@@ -12,3 +12,5 @@ Ten unedited captures from the installed Android app on 29 December 2026. Images
 - 07-atlas.png
 - 08-hourly-weather-charts.png
 - 09-mars-globe.png
+- 10-campaign-calendar.png
+- 11-campaign-solar-wind-map.png

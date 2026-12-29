@@ -1,3 +1,11 @@
+## 2026-12-29 — Scrolling Mars date card
+
+- Moved Sol/year/seasons into the Tonight document flow; removed the fixed Compose card. Values still come from the existing native MarsCalendar through a read-only local bridge and update every ten seconds.
+
+## 2026-12-29 — COMEA campaign restoration
+
+- Restored the original first-page campaign guidance, calendar and map. Explicit refresh through a fixed native HTTPS endpoint, bounded response size and timeouts, validated atomic offline storage, source/saved timestamps and old-data label. Verification: docs/CAMPAIGN-OFFLINE.md.
+
 - Startup date: Tonight and Events now begin on the current configured calendar date instead of a saved/previous night; manual browsing remains available.
 ## 2026-12-29 — First-page Martian date card
 

@@ -29,3 +29,13 @@ The four existing MarsCalendarDisplayTest cases passed, covering published year 
 Startup date correction: after the original player initializes, the app selects today's calendar date using the configured display time zone and aligns the Events range to the same date. This intentionally replaces the source's previous-night selection and saved old range on startup. Manual selections remain available during the session. No Earth-date row was added to the Mars card.
 
 Final build: debug/release assemblies and lint passed (2m21s). Emulator verified Sol 88, year 39, North Spring / South Autumn. Startup regression selected yesterday manually, restarted the app, and verified both mnDate and calendar start returned to 2026-12-29 with zero JavaScript errors. Xiaomi update succeeded and returned the same dates with zero errors; the native card displayed all four values. Updated screenshot/01-tonight.png, release APKs and checksums.
+
+## Campaign update — 29 December 2026
+
+The earlier campaign-unavailable limitation is superseded: first-page calendar, map and guidance are restored, with explicit refresh and validated persistent offline storage. See CAMPAIGN-OFFLINE.md and test-results/campaign/ for endpoint, provenance, network policy and test evidence. The native host now also permits one fixed COMEA request through the local /campaign route after an explicit refresh.
+
+## Scrolling Mars date card
+
+The card now lives inside the original mnPanel and scrolls with the first page. The fixed Compose card was removed. Its read-only martianDate bridge returns the same native MarsCalendar results; the local card retains EN/EL/FR/ES labels, hemisphere seasons and ten-second updates. Updating text does not recreate the card or scroll the document.
+
+Scrolling-card verification: debug/release builds and lint passed in 2m03s. Emulator and Xiaomi both showed Sol 88 / year 39 and correct seasons, moved the card 1000 CSS pixels with the document, and retained scroll position after the next ten-second update, with zero JavaScript errors. The update is installed on Xiaomi; screenshot/01-tonight.png and release APKs were refreshed.

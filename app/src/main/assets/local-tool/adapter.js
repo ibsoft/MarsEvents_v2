@@ -15,7 +15,7 @@
     #mnPanel #mnNow{grid-column:1/-1;justify-self:start;margin:0!important}
     #mnPanel #mnNow[style*="visibility: hidden"]{display:none!important}
     #sec-ce-soir .mnslider{position:relative!important;top:auto!important}
-    #pevNav .pvL,#pevNav .pvR{display:none!important} #campPanel,#newAddr{display:none!important} #mnPanel .mnslider{position:relative!important;top:auto!important}
+    #pevNav .pvL,#pevNav .pvR{display:none!important} #newAddr{display:none!important} #mnPanel .mnslider{position:relative!important;top:auto!important}
     footer.foot,#sec-ce-soir>.pevSecH{display:none!important}
     #sec-ce-soir>.pevSecB{display:block!important}
     html:not(.jupiterEvents):not(.jupiterControls) #sec-phenomenes,
