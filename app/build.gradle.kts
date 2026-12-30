@@ -6,8 +6,8 @@ android {
         applicationId = "org.marsevents"
         minSdk = 26
         targetSdk = 37
-        versionCode = 14
-        versionName = "2.0.0"
+        versionCode = 15
+        versionName = "2.0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
@@ -24,6 +24,7 @@ android {
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }
 dependencies {
+ implementation(project(":store-updates"))
     implementation("androidx.core:core-splashscreen:1.2.0")
     implementation("androidx.core.locationbutton:locationbutton-compose:1.0.0-alpha01")
     implementation(project(":core"))

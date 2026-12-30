@@ -162,3 +162,7 @@ Per the latest owner correction, Tonight and its observing card now precede Mars
 - Added live apparent disk diameter, 13 illustrated scientific guide entries and eight documented feature-centre ROIs with image, map, CSV, Markdown and ZIP downloads.
 - Added opposition/event alert selection with lead time, quiet hours and saved-alert management.
 - Verified four-language resources, science and reminder device tests, corrected numeric CSV regression, release assembly/lint and final Xiaomi in-place installation. See docs/RELEASE-1.1.7.md.
+
+
+## myPlayStore updates — 2026-12-30
+Automatic daily update checks and a manual Settings action are integrated. See `docs/APP-UPDATES.md` for network/privacy behavior, notification permissions, API contract and rollout. Core features remain offline. Validation is recorded separately in `docs/UPDATER-VERIFICATION.md`.

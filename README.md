@@ -28,3 +28,7 @@ JDK 17, Android SDK 37.2, Gradle 9.6. Set untracked `local.properties` to your S
 Run `OfflineV2Test` on a dedicated emulator only. It uses synthetic weather and a test site; never run it on a real phone. Native legacy tests target `LegacyActivity`, preserving the original application's regression workflows.
 
 The original HTML is bundled byte-for-byte; changes live in the host and adapter. Source URL, checksum and coverage are recorded in `docs/local-tool-provenance.json`. Existing source/asset licences and `docs/REUSE-PERMISSION.md` remain applicable. This delivery does not grant new public redistribution rights. No release signing key or publication is included.
+
+
+## myPlayStore updates — 2026-12-30
+Automatic daily update checks and a manual Settings action are integrated. See `docs/APP-UPDATES.md` for network/privacy behavior, notification permissions, API contract and rollout. Core features remain offline. Validation is recorded separately in `docs/UPDATER-VERIFICATION.md`.

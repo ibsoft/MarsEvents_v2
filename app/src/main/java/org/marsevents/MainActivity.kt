@@ -17,7 +17,7 @@ import androidx.compose.ui.viewinterop.AndroidView
 
 class MainActivity:OriginalToolActivity(){
  override fun attachBaseContext(base:android.content.Context){super.attachBaseContext(AppLanguage.wrap(base))}
- override fun onCreate(savedInstanceState:Bundle?){installSplashScreen();super.onCreate(savedInstanceState);setContent{MarsV2App()}}
+ override fun onCreate(savedInstanceState:Bundle?){installSplashScreen();super.onCreate(savedInstanceState);org.ibsoft.updates.StoreUpdates.start(this);setContent{MarsV2App()}}
 }
 @Composable internal fun v2Text(en:String,el:String,fr:String,es:String):String=when(androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language){"el"->el;"fr"->fr;"es"->es;else->en}
 @Composable private fun MarsV2App(){
@@ -38,6 +38,7 @@ class MainActivity:OriginalToolActivity(){
      3->ExploreScreen(red)
      4->Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)){
       Text(v2Text("Observing settings","Ρυθμίσεις παρατήρησης","Réglages d’observation","Ajustes de observación"),style=MaterialTheme.typography.headlineSmall)
+      Button(onClick={org.ibsoft.updates.StoreUpdates.open(host)},modifier=Modifier.fillMaxWidth()){Text(org.ibsoft.updates.Words.get(host,"check"))}
       AndroidView(factory={(host.toolRoot.parent as? android.view.ViewGroup)?.removeView(host.toolRoot);host.toolRoot},modifier=Modifier.fillMaxWidth().height(host.controlsHeight.dp))
       LanguageControl()
       Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically){Switch(red,{red=it;p.edit().putBoolean("red",it).apply()});Text(v2Text("Night vision","Νυχτερινή όραση","Vision nocturne","Visión nocturna"))}

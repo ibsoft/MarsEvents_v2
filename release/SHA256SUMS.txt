@@ -1,3 +1,4 @@
 5a5a1c3297d1070c62970244aca14e28200626421418cafcf625e1894134daf2  MarsEvents-2.0.0-debug.apk
 d00c732a58af715fba954666b6916c2448b17d41b63b36d1857f5f6667a89e70  MarsEvents-2.0.0-release-unsigned.apk
 b54e0c3d50af9595af994eaaaaf86d4115270ce0421bbdf77ca8df60767592f8  MarsEvents-2.0.0-release.apk
+df3c95f571f6c5385af8477610daf7c8ad44d9ee8f9ce27e18ad813c99bba7f8  MarsEvents-2.0.1-release.apk
